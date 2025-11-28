@@ -1,0 +1,100 @@
+Initial Dish List: []
+Initial Location List: []
+
+Populated Dish List:
+Dish [dishId=1267, dishName="Cheese Pizza", cost=160.0, timeToCook=8.0, locSetOfDish=null]
+Dish [dishId=1261, dishName="Mozerella pizza", cost=250.0, timeToCook=5.0, locSetOfDish=null]
+Dish [dishId=1269, dishName="Hot Dogs Pizza", cost=240.0, timeToCook=7.0, locSetOfDish=null]
+Dish [dishId=1272, dishName="Chicken Piece Pizza", cost=190.0, timeToCook=8.0, locSetOfDish=null]
+Dish [dishId=1274, dishName="Veg Onion Pizza", cost=230.0, timeToCook=13.0, locSetOfDish=null]
+Dish [dishId=1275, dishName="Red Almond Pizza", cost=180.0, timeToCook=10.0, locSetOfDish=null]
+Dish [dishId=1280, dishName="Custard Pizza", cost=210.0, timeToCook=9.0, locSetOfDish=null]
+Total Dishes: 7
+
+Populated Location List:
+Location [locationCode=3042, locationDistance=23, locationTime=15.0]
+Location [locationCode=3023, locationDistance=16, locationTime=24.0]
+Location [locationCode=3051, locationDistance=7, locationTime=18.0]
+Location [locationCode=3049, locationDistance=22, locationTime=25.0]
+Location [locationCode=3058, locationDistance=20, locationTime=20.0]
+Location [locationCode=3056, locationDistance=6, locationTime=12.0]
+Location [locationCode=3089, locationDistance=12, locationTime=19.0]
+Location [locationCode=3078, locationDistance=14, locationTime=20.0]
+Location [locationCode=3057, locationDistance=10, locationTime=14.0]
+Location [locationCode=3044, locationDistance=14, locationTime=25.0]
+Location [locationCode=3041, locationDistance=13, locationTime=22.0]
+Total Locations: 11
+
+Updated Dish List with Locations:
+Dish [dishId=1267, dishName="Cheese Pizza", cost=160.0, timeToCook=8.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3041, locationDistance=13, locationTime=22.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 8
+Dish [dishId=1261, dishName="Mozerella pizza", cost=250.0, timeToCook=5.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3041, locationDistance=13, locationTime=22.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3044, locationDistance=14, locationTime=25.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3049, locationDistance=22, locationTime=25.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3023, locationDistance=16, locationTime=24.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 11
+Dish [dishId=1269, dishName="Hot Dogs Pizza", cost=240.0, timeToCook=7.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3041, locationDistance=13, locationTime=22.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 8
+Dish [dishId=1272, dishName="Chicken Piece Pizza", cost=190.0, timeToCook=8.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3041, locationDistance=13, locationTime=22.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 8
+Dish [dishId=1274, dishName="Veg Onion Pizza", cost=230.0, timeToCook=13.0, locSetOfDish=[Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 3
+Dish [dishId=1275, dishName="Red Almond Pizza", cost=180.0, timeToCook=10.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 7
+Dish [dishId=1280, dishName="Custard Pizza", cost=210.0, timeToCook=9.0, locSetOfDish=[Location [locationCode=3089, locationDistance=12, locationTime=19.0], Location [locationCode=3057, locationDistance=10, locationTime=14.0], Location [locationCode=3042, locationDistance=23, locationTime=15.0], Location [locationCode=3058, locationDistance=20, locationTime=20.0], Location [locationCode=3078, locationDistance=14, locationTime=20.0], Location [locationCode=3051, locationDistance=7, locationTime=18.0], Location [locationCode=3056, locationDistance=6, locationTime=12.0]]]
+Locations for this dish: 7
+
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+Cannot deliver dish to the specified location.
+
+Orders after calculation:
+Order [dishId=1261, locationCode=3058, totalCost=270.0]
+Order [dishId=1275, locationCode=3051, totalCost=187.0]
+Order [dishId=1267, locationCode=3042, totalCost=183.0]
+Order [dishId=1261, locationCode=3051, totalCost=257.0]
+Order [dishId=1267, locationCode=3089, totalCost=172.0]
+Order [dishId=1274, locationCode=3042, totalCost=253.0]
+Order [dishId=1261, locationCode=3078, totalCost=264.0]
+Order [dishId=1261, locationCode=3051, totalCost=257.0]
+Order [dishId=1267, locationCode=3058, totalCost=180.0]
+Order [dishId=1269, locationCode=3078, totalCost=254.0]
+Order [dishId=1267, locationCode=3051, totalCost=167.0]
+Order [dishId=1275, locationCode=3042, totalCost=203.0]
+Order [dishId=1280, locationCode=3089, totalCost=222.0]
+Order [dishId=1275, locationCode=3078, totalCost=194.0]
+Order [dishId=1280, locationCode=3051, totalCost=217.0]
+Order [dishId=1274, locationCode=3056, totalCost=236.0]
+Order [dishId=1272, locationCode=3042, totalCost=213.0]
+Order [dishId=1275, locationCode=3051, totalCost=187.0]
+Order [dishId=1272, locationCode=3058, totalCost=210.0]
+Order [dishId=1275, locationCode=3042, totalCost=203.0]
+Order [dishId=1280, locationCode=3056, totalCost=216.0]
+Order [dishId=1272, locationCode=3051, totalCost=197.0]
+Order [dishId=1274, locationCode=3042, totalCost=253.0]
+Order [dishId=1274, locationCode=3056, totalCost=236.0]
+Order [dishId=1267, locationCode=3041, totalCost=173.0]
+Order [dishId=1269, locationCode=3057, totalCost=250.0]
+Order [dishId=1274, locationCode=3057, totalCost=240.0]
+Order [dishId=1267, locationCode=3057, totalCost=170.0]
+
+Free Delivery Eligible Orders:
+The Order [dishId=1261, locationCode=3051, totalCost=257.0] is eligible for free delievry.
+The Order [dishId=1261, locationCode=3051, totalCost=257.0] is eligible for free delievry.
+The Order [dishId=1280, locationCode=3051, totalCost=217.0] is eligible for free delievry.
+The Order [dishId=1274, locationCode=3056, totalCost=236.0] is eligible for free delievry.
+The Order [dishId=1280, locationCode=3056, totalCost=216.0] is eligible for free delievry.
+The Order [dishId=1274, locationCode=3056, totalCost=236.0] is eligible for free delievry.
